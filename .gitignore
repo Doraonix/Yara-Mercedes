@@ -1,0 +1,6 @@
+# Intermediate files (downloaded footage, renders, scratch). Never commit these.
+work/
+*.mp4
+*.mov
+*.wav
+__pycache__/
